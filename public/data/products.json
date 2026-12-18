@@ -1,0 +1,138 @@
+[
+  {
+    "id": 1,
+    "nome": "Óculos de sol preto com lente UV",
+    "preco": 99.9,
+    "discount": 20,
+    "imagem": "/assets/img/produto-oculos.jpg",
+    "categoria": 1,
+    "descricao": "Óculos de sol com proteção UV e armação leve para uso diário.",
+    "variacoes": {
+      "tamanhos": [],
+      "cores": ["Preto", "Azul"]
+    },
+    "avaliacao": {
+      "nota": 4.7,
+      "total": 128
+    }
+  },
+  {
+    "id": 2,
+    "nome": "Bolsa tote em tecido alças duplas",
+    "preco": 99.9,
+    "discount": 20,
+    "imagem": "/assets/img/produto-bolsa.jpg",
+    "categoria": 2,
+    "descricao": "Bolsa tote espaçosa em tecido resistente com alças duplas reforçadas.",
+    "variacoes": {
+      "tamanhos": [],
+      "cores": ["Bege", "Preta"]
+    },
+    "avaliacao": {
+      "nota": 4.6,
+      "total": 94
+    }
+  },
+  {
+    "id": 3,
+    "nome": "Sapato oxford de couro bico arredondado",
+    "preco": 400,
+    "discount": 20,
+    "imagem": "/assets/img/produto-sapato.jpg",
+    "categoria": 3,
+    "descricao": "Sapato oxford em couro com acabamento premium e solado confortável.",
+    "variacoes": {
+      "tamanhos": ["37", "38", "39", "40", "41"],
+      "cores": ["Marrom", "Preto"]
+    },
+    "avaliacao": {
+      "nota": 4.8,
+      "total": 76
+    }
+  },
+  {
+    "id": 4,
+    "nome": "Camiseta preta unissex gola careca",
+    "preco": 79.92,
+    "discount": 20,
+    "imagem": "/assets/img/produto-camiseta.jpg",
+    "categoria": 4,
+    "descricao": "Camiseta unissex de algodão com modelagem confortável e gola careca.",
+    "variacoes": {
+      "tamanhos": ["P", "M", "G", "GG"],
+      "cores": ["Preto", "Branco"]
+    },
+    "avaliacao": {
+      "nota": 4.5,
+      "total": 212
+    }
+  },
+  {
+    "id": 5,
+    "nome": "Óculos de sol preto com lente UV Premium",
+    "preco": 129.9,
+    "discount": 20,
+    "imagem": "/assets/img/produto-oculos.jpg",
+    "categoria": 1,
+    "descricao": "Versão premium dos óculos com lentes polarizadas e maior conforto.",
+    "variacoes": {
+      "tamanhos": [],
+      "cores": ["Preto", "Roxo"]
+    },
+    "avaliacao": {
+      "nota": 4.9,
+      "total": 53
+    }
+  },
+  {
+    "id": 6,
+    "nome": "Bolsa tote em tecido alças duplas Urban",
+    "preco": 119.9,
+    "discount": 20,
+    "imagem": "/assets/img/produto-bolsa.jpg",
+    "categoria": 2,
+    "descricao": "Bolsa tote linha urban com bolso interno e fechamento reforçado.",
+    "variacoes": {
+      "tamanhos": [],
+      "cores": ["Areia", "Caramelo"]
+    },
+    "avaliacao": {
+      "nota": 4.4,
+      "total": 66
+    }
+  },
+  {
+    "id": 7,
+    "nome": "Sapato oxford de couro bico arredondado Classic",
+    "preco": 429.9,
+    "discount": 20,
+    "imagem": "/assets/img/produto-sapato.jpg",
+    "categoria": 3,
+    "descricao": "Oxford clássico de couro legítimo para ocasiões formais e casuais.",
+    "variacoes": {
+      "tamanhos": ["37", "38", "39", "40", "41"],
+      "cores": ["Preto"]
+    },
+    "avaliacao": {
+      "nota": 4.7,
+      "total": 48
+    }
+  },
+  {
+    "id": 8,
+    "nome": "Camiseta preta unissex gola careca Basic",
+    "preco": 69.9,
+    "discount": 20,
+    "imagem": "/assets/img/produto-camiseta.jpg",
+    "categoria": 4,
+    "descricao": "Camiseta básica unissex para combinações do dia a dia.",
+    "variacoes": {
+      "tamanhos": ["P", "M", "G", "GG"],
+      "cores": ["Preto", "Cinza"]
+    },
+    "avaliacao": {
+      "nota": 4.3,
+      "total": 101
+    }
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/categoria",
+      "destination": "/categoria.html"
+    },
+    {
+      "source": "/produto",
+      "destination": "/produto.html"
+    },
+    {
+      "source": "/login",
+      "destination": "/login.html"
+    },
+    {
+      "source": "/cadastro",
+      "destination": "/cadastro.html"
+    },
+    {
+      "source": "/sacola",
+      "destination": "/sacola.html"
+    }
+  ]
+}

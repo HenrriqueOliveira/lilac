@@ -1,0 +1,70 @@
+[
+  {
+    "id": 101,
+    "nome": "Bolsa tote em tecido alças duplas Launch",
+    "preco": 99.9,
+    "discount": 20,
+    "imagem": "/assets/img/produto-bolsa.jpg",
+    "categoria": 2,
+    "descricao": "Lançamento da linha tote com acabamento premium e alças reforçadas.",
+    "variacoes": {
+      "tamanhos": [],
+      "cores": ["Nude", "Preto"]
+    },
+    "avaliacao": {
+      "nota": 4.5,
+      "total": 19
+    }
+  },
+  {
+    "id": 102,
+    "nome": "Camiseta preta unissex gola careca Launch",
+    "preco": 79.92,
+    "discount": 20,
+    "imagem": "/assets/img/produto-camiseta.jpg",
+    "categoria": 4,
+    "descricao": "Lançamento em algodão premium com modelagem reta unissex.",
+    "variacoes": {
+      "tamanhos": ["P", "M", "G", "GG"],
+      "cores": ["Preto", "Off white"]
+    },
+    "avaliacao": {
+      "nota": 4.6,
+      "total": 27
+    }
+  },
+  {
+    "id": 103,
+    "nome": "Óculos de sol preto com lente UV Launch",
+    "preco": 99.9,
+    "discount": 20,
+    "imagem": "/assets/img/produto-oculos.jpg",
+    "categoria": 1,
+    "descricao": "Óculos lançamento com proteção UV e design contemporâneo.",
+    "variacoes": {
+      "tamanhos": [],
+      "cores": ["Azul", "Roxo"]
+    },
+    "avaliacao": {
+      "nota": 4.4,
+      "total": 14
+    }
+  },
+  {
+    "id": 104,
+    "nome": "Sapato oxford de couro bico arredondado Launch",
+    "preco": 400,
+    "discount": 20,
+    "imagem": "/assets/img/produto-sapato.jpg",
+    "categoria": 3,
+    "descricao": "Lançamento da coleção oxford com couro macio e palmilha anatômica.",
+    "variacoes": {
+      "tamanhos": ["37", "38", "39", "40", "41"],
+      "cores": ["Marrom", "Preto"]
+    },
+    "avaliacao": {
+      "nota": 4.7,
+      "total": 22
+    }
+  }
+]

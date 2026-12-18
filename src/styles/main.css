@@ -1,0 +1,36 @@
+/*const grid = document.getElementById("productGrid");
+const searchInput = document.getElementById("searchInput");
+const maxPriceInput = document.getElementById("maxPrice");
+
+function renderProducts() {
+  const search = searchInput.value.toLowerCase();
+  const maxPrice = parseFloat(maxPriceInput.value);
+
+  grid.innerHTML = "";
+
+  products
+    .filter(p =>
+      p.name.toLowerCase().includes(search) &&
+      (!maxPrice || p.price <= maxPrice)
+    )
+    .forEach(product => {
+      grid.innerHTML += `
+        <div class="card">
+          <img src="${product.image}">
+          <h3>${product.name}</h3>
+          <p>R$ ${product.price.toFixed(2)}</p>
+          <a href="produto.html?id=${product.id}">
+            <button>Ver Produto</button>
+          </a>
+          <button onclick="addToCart(${product.id})">
+            Adicionar
+          </button>
+        </div>
+      `;
+    });
+}
+
+searchInput.addEventListener("input", renderProducts);
+maxPriceInput.addEventListener("input", renderProducts);
+
+renderProducts();
